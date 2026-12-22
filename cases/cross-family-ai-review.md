@@ -2,7 +2,7 @@
 
 [Back to the portfolio](../README.md)
 
-**A working practice, not a measured result.** Inspected on 22 December 2026: merge metadata and the current rule files in private repositories. The review records of the two merged pull requests below are earlier delivery records and were not re-inspected. No new reviews or test runs were performed for this note.
+**A working practice, not a measured result.** Inspected on 22 December 2026: merge metadata and the current rule files in private repositories. The two observations below come from earlier delivery records, the descriptions and review records of two merged pull requests, which were not re-inspected. No new reviews or test runs were performed for this note.
 
 ## The problem
 
@@ -27,7 +27,7 @@ I set these working rules and decide what work goes ahead. AI agents write the c
 
 ## Two observations
 
-These are curated, high-level examples of the kind of work these rules govern. They are not evidence that cross-family review caused or found them.
+Both observations come from earlier delivery records: the descriptions of two merged pull requests, written when the work was merged. They were not re-inspected for this note and are listed under "Recorded earlier" in the [evidence index](../EVIDENCE.md). They are curated, high-level examples of the kind of work these rules govern, not evidence that cross-family review caused or found them.
 
 **A shorter instruction file with a link check.** The shared `AGENTS.md` instructions were compressed. A documentation link checker was added alongside the change, so that a link to a moved or removed document is reported instead of being left broken. A shorter instruction file depends more on its links, so a broken link becomes a missing rule.
 
@@ -35,7 +35,7 @@ These are curated, high-level examples of the kind of work these rules govern. T
 
 ## What the evidence supports
 
-On 22 December 2026, merge metadata and the current rule files in private repositories were inspected for this note. The rule files show that the rules described above are written down. The merge metadata shows that the two pull requests behind the observations were merged. Their review records are earlier delivery records; they were not re-inspected for this note, and the review sessions were not repeated.
+On 22 December 2026, merge metadata and the current rule files in private repositories were inspected for this note. The rule files show that the rules described above are written down. The merge metadata shows that the two pull requests behind the observations were merged. Their descriptions and review records, the source of the two observations, are earlier delivery records; they were not re-inspected for this note, and the review sessions were not repeated.
 
 Historical compliance was not fully checked. The note does not claim that every pull request followed these rules.
 
@@ -49,4 +49,4 @@ The underlying repositories and records remain private. This public note does no
 
 ## What I would check next
 
-Count reviewer findings that changed a pull request before merge, defects found after merge and reverted pull requests, each with its denominator. Only that comparison could support a claim about the value of the second family. [The validation plan](../VALIDATION-PLAN.md) describes the measures; no results have been collected yet.
+For every merged pull request in a defined period, count reviewer findings that changed a pull request before merge, rejected findings, defects found after merge and reverted pull requests, each with its denominator. These counts alone cannot show the value of the second family; a comparison with changes reviewed within the same model family would also be needed. [The validation plan](../VALIDATION-PLAN.md) describes the measures; no results have been collected yet.

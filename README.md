@@ -57,4 +57,4 @@ Source applications remain private. Public screenshots use synthetic fixtures; t
 
 [GitHub profile](https://github.com/joselehti-sudo) · [LinkedIn](https://www.linkedin.com/in/jose-lehtim%C3%A4ki-a22a36171/)
 
-_Last evidence review: 22 December 2026._
+_Last evidence review: 22 December 2026 (older cases not re-run; see the evidence index)._
