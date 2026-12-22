@@ -20,9 +20,9 @@ I set these working rules and decide what work goes ahead. AI agents write the c
 |---|---|---|
 | The writer and the reviewer of a change come from different AI model families. | The aim is to reduce blind spots shared by the writer and the reviewer. | Whether it does has not been measured. Two families can still miss the same problem. |
 | Both families are named on every pull request. | A reader can see which family wrote and which reviewed without reconstructing it from session logs. | Naming the families makes the division traceable. It does not show that the review was thorough. |
-| One `AGENTS.md` instruction standard for all coding tools. | Every agent starts from the same project rules. | Tools interpret instructions differently; a shared file does not guarantee identical behaviour. |
+| One `AGENTS.md` instruction standard for several coding tools. | Every agent starts from the same project rules. | Tools interpret instructions differently; a shared file does not guarantee identical behaviour. |
 | Deterministic hooks for rules that can be checked mechanically. | A check that runs the same way every time does not depend on an agent remembering an instruction. | Hooks only cover what can be checked mechanically. Judgement still needs review. |
-| Shared skills synced across the coding tools. | A repeated procedure is written once rather than kept in several diverging copies. | The sync itself has to be maintained and checked. |
+| Shared skills synced across several coding tools. | A repeated procedure is written once rather than kept in several diverging copies. | The sync itself has to be maintained and checked. |
 | One in, old out: a pull request that replaces a rule, script or document also removes the old one. | Two versions of a rule leave the next reader guessing which one applies. | Each removal needs a deliberate check of what the old piece still did. |
 
 ## Two observations
@@ -35,9 +35,9 @@ These are curated, high-level examples of the kind of work these rules govern. T
 
 ## What the evidence supports
 
-On 22 December 2026, merge metadata and the current rule files in private repositories were inspected for this note. They show that the rules described above are written down and in use. Pull request review records are earlier delivery records; their review sessions were not repeated.
+On 22 December 2026, merge metadata and the current rule files in private repositories were inspected for this note. They show that the rules described above are written down in instruction files and recorded on reviewed, merged pull requests. Pull request review records are earlier delivery records; their review sessions were not repeated.
 
-The note does not claim that every historical pull request was checked for compliance with these rules.
+Historical compliance was not fully checked. The note does not claim that every pull request followed these rules.
 
 ## What is not established
 

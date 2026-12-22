@@ -44,11 +44,11 @@ A small recorded evaluation raised a question about how a suggested sequence can
 
 ### [AI-assisted delivery: keeping the writer and the reviewer apart](cases/cross-family-ai-review.md)
 
-The agent that reviews a change comes from a different AI model family than the agent that wrote it, and both are named on the pull request. One instruction standard is shared across several coding tools, and replaced rules are removed in the same pull request. The note explains these rules and why their effect on quality is not yet measured.
+Does separating the writer and the reviewer of a change into different AI model families make AI-assisted work easier to check? The note describes the rules written down for this: both families are named on the pull request, one instruction standard is shared across several coding tools, and a replaced rule is removed in the same pull request. It explains what the reviewed, merged pull requests show, what was not checked and why the effect on quality is not yet measured.
 
 ## Evidence and next steps
 
-- [Evidence index](EVIDENCE.md): what was inspected now, what comes from delivery records, and what remains unproven.
+- [Evidence index](EVIDENCE.md): what was inspected now, what comes from delivery records (older cases were not re-run), and what remains unproven.
 - [Validation plan](VALIDATION-PLAN.md): the next usability and business checks, with tasks, measurements and stopping conditions.
 
 The workshop changes are merged. Their live usability and business impact are not established by these cases. The offer workflow remains a local trial. No time savings, revenue gains or production-readiness claim is inferred from passing tests.
