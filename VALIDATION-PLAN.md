@@ -2,7 +2,7 @@
 
 [Portfolio](README.md)
 
-**Proposed next work, not completed research.** No users recruited as of 22 December 2026. No measurements below have been collected for this portfolio.
+**Proposed next work, not completed research.** No users have been recruited as of 22 December 2026, and no measurements below have been collected for this portfolio.
 
 The workshop and offer cases already have implementation evidence. The next uncertainty is whether the intended users can complete the work correctly and whether the workflow earns its place in their day.
 

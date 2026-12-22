@@ -44,7 +44,7 @@ A small recorded evaluation raised a question about how a suggested sequence can
 
 ### [AI-assisted delivery: keeping the writer and the reviewer apart](cases/cross-family-ai-review.md)
 
-Does separating the writer and the reviewer of a change into different AI model families make AI-assisted work easier to check? The note describes the rules written down for this: both families are named on the pull request, one instruction standard is shared across several coding tools, and a replaced rule is removed in the same pull request. It explains what the reviewed, merged pull requests show, what was not checked and why the effect on quality is not yet measured.
+Does a reviewer from a different model family catch issues that a same-family review would miss, before they reach the main branch? The note describes the rules written down for this: both families must be named on each pull request, one instruction standard is shared across several coding tools, and a replaced rule is removed in the same pull request. It explains what merge metadata and the current rule files show, what was not checked and why the effect on quality is not yet measured.
 
 ## Evidence and next steps
 
