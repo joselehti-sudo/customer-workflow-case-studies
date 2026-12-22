@@ -2,7 +2,7 @@
 
 [Portfolio](README.md)
 
-**Proposed next work, not completed research.** No users have been recruited and no measurements below have been collected for this portfolio.
+**Proposed next work, not completed research.** No users have been recruited as of 22 December 2026, and no measurements below have been collected for this portfolio.
 
 The workshop and offer cases already have implementation evidence. The next uncertainty is whether the intended users can complete the work correctly and whether the workflow earns its place in their day.
 
@@ -54,7 +54,20 @@ Before beginning, agree eligible work types, stop conditions and who reviews eac
 
 A wrong customer promise, unintended approval or lost history pauses the pilot for investigation. Failing safely can protect the customer while still revealing a usability problem.
 
-## 4. What changes in the portfolio afterwards
+## 4. Cross-family AI review: is the second family worth it?
+
+**No results yet.** The question is whether a reviewer from a different AI model family finds problems that would otherwise reach the main branch. Define the repositories and time period before counting, and include every merged pull request in that period rather than selected examples.
+
+| Measure | Definition | How to report it |
+|---|---|---|
+| Findings before merge | Reviewer findings that led to a change before merge, recorded by severity | Pull requests with at least one accepted finding / reviewed pull requests |
+| Rejected findings | Findings the writer or I judged incorrect or not worth acting on | Rejected findings / all findings, kept visible rather than dropped |
+| Defects after merge | Defects traced to a change that had passed cross-family review | Defects found after merge / merged pull requests, with the tracing method stated |
+| Reverted pull requests | Merged changes later reverted | Reverts / merged pull requests |
+
+These counts alone cannot show value. Where practical, compare with changes reviewed within the same model family, matched by size and type, and record any change merged without the second review. The number of review comments is not a quality measure. Small counts give direction, not a claim of higher quality, speed or fewer defects.
+
+## 5. What changes in the portfolio afterwards
 
 Add the observation date, version, participant roles, task count and exact denominator. Explain what changed because of the feedback. Keep unsuccessful cases visible.
 

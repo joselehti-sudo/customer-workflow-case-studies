@@ -2,7 +2,7 @@
 
 [Portfolio](README.md)
 
-Evidence was reviewed on **2 November 2026**. This is a curated portfolio, not an independent product certification.
+Evidence was reviewed on **22 December 2026**. This is a curated portfolio, not an independent product certification. The older cases were not re-run in this review; their historical test results remain recorded with their original dates.
 
 | Case | Inspected in this portfolio work | Recorded earlier | Not established |
 |---|---|---|---|
@@ -11,6 +11,7 @@ Evidence was reviewed on **2 November 2026**. This is a curated portfolio, not a
 | [Invoice review](evidence/invoice-review.md) | Current display logic and tests, merge and CI records, synthetic screenshots | Component/API/browser checks and PDF comparison | Fewer invoice corrections or time saved in live use |
 | [Vire: programme fit](cases/vire-program-fit.md) | Pinned decision record, signal and workout code, three existing test cases and the delivery record | First implementation and a deferred product question about the signal | Reproduced end-to-end defect, coach interpretation, retention or training outcomes; tests were not rerun |
 | [AI recommendations and decisions](cases/ai-recommendation-boundaries.md) | Pinned run summary, acceptance record, revised wording and pending-retest ledger | Five AI-run and AI-graded scenarios in one recorded model class | Effectiveness of the wording change, independent transcript verification or general model reliability |
+| [Cross-family AI review](cases/cross-family-ai-review.md) | Merge metadata and current rule files | Descriptions and review records of the two merged pull requests, the source of the two observations | Quality, speed or defect impact; full rule compliance |
 
 ## Attribution
 

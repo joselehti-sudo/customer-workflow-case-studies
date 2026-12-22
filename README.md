@@ -32,7 +32,7 @@ A smaller example: expose the current visit's reading at the point where office 
 
 ## Questions I am working through
 
-These two notes show work that is still developing. Each follows one question through the available evidence and explains the next check.
+These three notes show work that is still developing. Each follows one question through the available evidence and explains the next check.
 
 ### [Vire: when the training plan does not fit everyday life](cases/vire-program-fit.md)
 
@@ -42,9 +42,13 @@ A coaching app can notice repeated time pressure. But what should that signal me
 
 A small recorded evaluation raised a question about how a suggested sequence can read like an agreed plan. I explain the observation, the wording change and why a comparison is still needed before calling it an improvement.
 
+### [AI-assisted delivery: keeping the writer and the reviewer apart](cases/cross-family-ai-review.md)
+
+Does a reviewer from a different model family catch issues that a same-family review would miss, before they reach the main branch? The note describes the rules written down for this: both families must be named on each pull request, one instruction standard is shared across several coding tools, and a replaced rule is removed in the same pull request. It explains what merge metadata and the current rule files show, what was not checked and why the effect on quality is not yet measured.
+
 ## Evidence and next steps
 
-- [Evidence index](EVIDENCE.md): what was inspected now, what comes from delivery records, and what remains unproven.
+- [Evidence index](EVIDENCE.md): what was inspected now, what comes from delivery records (older cases were not re-run), and what remains unproven.
 - [Validation plan](VALIDATION-PLAN.md): the next usability and business checks, with tasks, measurements and stopping conditions.
 
 The workshop changes are merged. Their live usability and business impact are not established by these cases. The offer workflow remains a local trial. No time savings, revenue gains or production-readiness claim is inferred from passing tests.
@@ -53,4 +57,4 @@ Source applications remain private. Public screenshots use synthetic fixtures; t
 
 [GitHub profile](https://github.com/joselehti-sudo) · [LinkedIn](https://www.linkedin.com/in/jose-lehtim%C3%A4ki-a22a36171/)
 
-_Last evidence review: 2 November 2026._
+_Last evidence review: 22 December 2026 (older cases not re-run; see the evidence index)._
