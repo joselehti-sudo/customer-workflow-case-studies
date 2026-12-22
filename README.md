@@ -32,7 +32,7 @@ A smaller example: expose the current visit's reading at the point where office 
 
 ## Questions I am working through
 
-These two notes show work that is still developing. Each follows one question through the available evidence and explains the next check.
+These three notes show work that is still developing. Each follows one question through the available evidence and explains the next check.
 
 ### [Vire: when the training plan does not fit everyday life](cases/vire-program-fit.md)
 
@@ -41,6 +41,10 @@ A coaching app can notice repeated time pressure. But what should that signal me
 ### [AI work: keeping recommendations separate from decisions](cases/ai-recommendation-boundaries.md)
 
 A small recorded evaluation raised a question about how a suggested sequence can read like an agreed plan. I explain the observation, the wording change and why a comparison is still needed before calling it an improvement.
+
+### [AI-assisted delivery: keeping the writer and the reviewer apart](cases/cross-family-ai-review.md)
+
+The agent that reviews a change comes from a different AI model family than the agent that wrote it, and both are named on the pull request. One instruction standard is shared across several coding tools, and replaced rules are removed in the same pull request. The note explains these rules and why their effect on quality is not yet measured.
 
 ## Evidence and next steps
 
@@ -53,4 +57,4 @@ Source applications remain private. Public screenshots use synthetic fixtures; t
 
 [GitHub profile](https://github.com/joselehti-sudo) · [LinkedIn](https://www.linkedin.com/in/jose-lehtim%C3%A4ki-a22a36171/)
 
-_Last evidence review: 2 November 2026._
+_Last evidence review: 22 December 2026._
